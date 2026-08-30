@@ -14,4 +14,4 @@ This repository contains exercises, notes, and small projects created while I le
 
 ## Progress
 
-- Think Python — Chapter 1 completed.
+- Think Python — Chapters 1 and 2 completed.
